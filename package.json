@@ -4,7 +4,7 @@
   "version": "1.0.0",
   "description": "Repair shop management for cars and motorcycles, with an interactive 3D vehicle.",
   "author": "Emir Karatekin <https://github.com/emrkaratekin>",
-  "homepage": "https://emrkaratekin.github.io/torqbook/",
+  "homepage": "https://emirkaratekin.pl/torqbook/",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/emrkaratekin/torqbook.git"

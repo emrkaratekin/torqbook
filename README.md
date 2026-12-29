@@ -6,7 +6,7 @@
 
 **Repair shop management for cars and motorcycles, built around an interactive 3D vehicle.**
 
-[**Open the live demo**](https://emrkaratekin.github.io/torqbook/) &nbsp;·&nbsp; [Download for Windows](https://github.com/emrkaratekin/torqbook/releases/latest) &nbsp;·&nbsp; [How it is built](#how-it-is-built)
+[**Open the live demo**](https://emirkaratekin.pl/torqbook/) &nbsp;·&nbsp; [Download for Windows](https://github.com/emrkaratekin/torqbook/releases/latest) &nbsp;·&nbsp; [How it is built](#how-it-is-built)
 
 [![CI](https://github.com/emrkaratekin/torqbook/actions/workflows/ci.yml/badge.svg)](https://github.com/emrkaratekin/torqbook/actions/workflows/ci.yml)
 ![TypeScript](https://img.shields.io/badge/TypeScript-strict-3178c6)
