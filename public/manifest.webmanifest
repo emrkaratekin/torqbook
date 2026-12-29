@@ -1,0 +1,10 @@
+{
+  "name": "Torqbook",
+  "short_name": "Torqbook",
+  "description": "Repair shop management with a 3D vehicle",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0c2a33",
+  "theme_color": "#0c2a33",
+  "icons": [{ "src": "./icon-512.png", "sizes": "512x512", "type": "image/png" }]
+}

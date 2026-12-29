@@ -1,0 +1,8 @@
+dist
+dist-electron
+out
+package-lock.json
+src/core/catalog
+src/i18n/locales
+README.md
+*.css

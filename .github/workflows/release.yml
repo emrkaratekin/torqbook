@@ -1,0 +1,24 @@
+name: Windows release
+on:
+  push:
+    tags: ['v*']
+permissions:
+  contents: write
+jobs:
+  installer:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+      - run: sudo apt-get update && sudo apt-get install -y nsis
+      - run: npm ci
+      - run: npm test
+      - run: npm run package
+      - uses: softprops/action-gh-release@v3
+        with:
+          files: out/Torqbook-Setup-*.exe
+          fail_on_unmatched_files: true
+          generate_release_notes: true
